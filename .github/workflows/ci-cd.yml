@@ -104,7 +104,7 @@ jobs:
           context: .
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/hospital-appointment-api:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/hospital-appointment-api:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/hospital_fastapi:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/hospital_fastapi:${{ github.sha }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
